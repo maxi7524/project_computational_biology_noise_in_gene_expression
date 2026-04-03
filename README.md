@@ -57,9 +57,10 @@ To reproduce the analysis and access the model files, run the provided shell scr
 
 ## License
 
-This project is licensed under a hybrid model to protect both the code and the intellectual property of the research:
+## License
 
-* **Code & Scripts:** Distributed under the **MIT License**. You are free to use, modify, and distribute the code, provided that the original copyright notice is included.
-* **Report & Biological Model:** The PDF report and the COPASI model structure are licensed under **CC BY-NC-ND 4.0** (Creative Commons Attribution-NonCommercial-NoDerivs). This means you may download and share the work with proper attribution, but you cannot change it in any way or use it commercially.
+This project is licensed under the **MIT License**. 
+
+You are free to use, modify, and distribute the code, the COPASI model, and the report, provided that the original copyright notice and this permission notice are included in all copies or substantial portions of the software and documentation.
 
 *Copyright (c) 2026 Max Stróżyk, Norbert Szala*
