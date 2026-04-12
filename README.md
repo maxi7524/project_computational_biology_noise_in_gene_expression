@@ -55,8 +55,6 @@ To reproduce the analysis and access the model files, run the provided shell scr
 
 ## License
 
-## License
-
 This project is licensed under the **MIT License**. 
 
 You are free to use, modify, and distribute the code, the COPASI model, and the report, provided that the original copyright notice and this permission notice are included in all copies or substantial portions of the software and documentation.
