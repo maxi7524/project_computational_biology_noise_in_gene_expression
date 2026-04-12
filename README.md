@@ -1,5 +1,3 @@
-Here is a clean, professional `README.md` for your repository, covering all the technical details and project contributions.
-
 # Modeling Noise in Gene Expression: Intrinsic and Extrinsic Analysis
 
 This project explores the stochastic nature of gene expression, focusing on **intrinsic** and **extrinsic** noise. Using **COPASI**, we implemented a model based on existing literature (detailed in the included PDF) to compare deterministic and stochastic simulations.
